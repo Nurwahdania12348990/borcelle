@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Kedai Kopi Senja</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <div class="brand">
+        <span class="brand-mark">☕</span>
+        <span class="brand-name">Kedai Kopi Senja</span>
+      </div>
+      <nav class="nav">
+        <a href="index.html" class="active-link">Beranda</a>
+        <a href="menu.html">Menu Lengkap</a>
+        <a href="index.html#tentang">Tentang Kami</a>
+      </nav>
+      <a href="menu.html" class="btn btn-order">Pesan Sekarang</a>
+    </div>
+  </header>
+
+  <section class="hero" style="background-image: linear-gradient(180deg, rgba(20,14,10,0.35), rgba(20,14,10,0.85)), url('https://images.pexels.com/photos/35134952/pexels-photo-35134952.jpeg?auto=compress&cs=tinysrgb&w=1600');">
+    <div class="wrap hero-inner">
+      <div class="hero-text">
+        <p class="eyebrow">Kedai kopi lokal &middot; buka setiap hari</p>
+        <h1>Secangkir kisah,<br>diseduh setiap sore.</h1>
+        <p class="hero-sub">Kopi pilihan, dipanggang dalam batch kecil, disajikan dengan cara sederhana di sudut kota. Lihat menu lengkap kami, atau langsung mampir untuk secangkir hangat.</p>
+        <div class="hero-actions">
+          <a href="menu.html" class="btn btn-primary">Lihat Menu Lengkap</a>
+          <a href="#tentang" class="btn btn-outline">Tentang Kami</a>
+        </div>
+        <p class="hero-hours">Buka 08.00 &ndash; 22.00, setiap hari</p>
+      </div>
+    </div>
+  </section>
+
+  <main class="wrap">
+
+    <section class="highlight-section">
+      <div class="section-head">
+        <h2>Favorit Pelanggan</h2>
+        <p>Beberapa menu paling sering dipesan minggu ini.</p>
+      </div>
+      <div class="highlight-grid">
+        <a href="menu.html" class="highlight-card">
+          <img src="https://images.pexels.com/photos/186860/pexels-photo-186860.jpeg?auto=compress&cs=tinysrgb&w=500" alt="Cappuccino dengan latte art dan biskotti" loading="lazy">
+          <div class="highlight-info">
+            <h3>Cappuccino</h3>
+            <span>Rp 22.000</span>
+          </div>
+        </a>
+        <a href="menu.html" class="highlight-card">
+          <img src="https://images.pexels.com/photos/10320332/pexels-photo-10320332.jpeg?auto=compress&cs=tinysrgb&w=500" alt="Latte art di atas cangkir putih" loading="lazy">
+          <div class="highlight-info">
+            <h3>Es Kopi Susu</h3>
+            <span>Rp 20.000</span>
+          </div>
+        </a>
+        <a href="menu.html" class="highlight-card">
+          <img src="https://images.pexels.com/photos/19296861/pexels-photo-19296861.jpeg?auto=compress&cs=tinysrgb&w=500" alt="Croissant renyah close-up" loading="lazy">
+          <div class="highlight-info">
+            <h3>Croissant</h3>
+            <span>Rp 18.000</span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <section id="tentang" class="about-section">
+      <div class="about-img">
+        <img src="https://images.pexels.com/photos/7688357/pexels-photo-7688357.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Interior kedai kopi yang hangat dan nyaman" loading="lazy">
+      </div>
+      <div class="about-text">
+        <p class="eyebrow">Tentang Kami</p>
+        <h2>Tempat singgah sejenak dari hiruk pikuk</h2>
+        <p>Kedai Kopi Senja dimulai dari kecintaan sederhana pada biji kopi lokal dan percakapan yang jujur. Setiap cangkir kami racik dengan perhatian, ditemani camilan hangat, di ruang yang dibuat untuk betah berlama-lama.</p>
+        <a href="menu.html" class="btn btn-primary">Jelajahi Menu</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <p>&copy; <span id="year"></span> Kedai Kopi Senja. Dibuat dengan secangkir kesabaran.</p>
+    </div>
+  </footer>
+
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>

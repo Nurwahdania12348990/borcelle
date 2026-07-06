@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lokasi Outlet — Borcelle Coffee Shop</title>
+<link rel="stylesheet" href="style.css">
+<style>
+.page-hero{ padding:60px 0 20px; text-align:center; }
+.page-hero h1{ font-size:44px; font-weight:800; }
+@media (max-width:768px){ .page-hero h1{ font-size:32px; } }
+.page-hero p{ color:var(--espresso-soft); max-width:520px; margin:16px auto 0; }
+
+.outlet-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:26px; margin-top:36px; }
+@media (max-width:900px){ .outlet-grid{ grid-template-columns:repeat(2,1fr); } }
+@media (max-width:600px){ .outlet-grid{ grid-template-columns:1fr; } }
+.outlet-card{ overflow:hidden; }
+.outlet-card img{ height:170px; width:100%; object-fit:cover; }
+.outlet-card-body{ padding:22px; }
+.outlet-card-body h3{ font-size:17px; margin-bottom:8px; }
+.outlet-card-body .addr{ font-size:13.5px; color:var(--espresso-soft); margin:0 0 10px; min-height:38px; }
+.outlet-meta{ display:flex; gap:14px; font-size:12.5px; color:var(--espresso-soft); margin-bottom:14px; }
+.outlet-meta span{ display:flex; align-items:center; gap:5px; }
+.outlet-card-body .btn{ width:100%; justify-content:center; padding:10px; font-size:13px; }
+
+.map-embed{ border-radius:24px; overflow:hidden; box-shadow:var(--shadow); }
+.map-embed iframe{ width:100%; height:380px; border:0; display:block; }
+</style>
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-brand">
+      <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+        <defs><path id="lt1" d="M 70,210 A 130,130 0 0 1 330,210" /><path id="lb1" d="M 90,255 A 110,110 0 0 0 310,255" />
+        <radialGradient id="lg1" cx="50%" cy="42%" r="65%"><stop offset="0%" stop-color="#9A2E33"/><stop offset="100%" stop-color="#4A1215"/></radialGradient></defs>
+        <circle cx="200" cy="200" r="188" fill="url(#lg1)"/>
+        <circle cx="200" cy="200" r="188" fill="none" stroke="#F3E6CE" stroke-width="4"/>
+        <circle cx="200" cy="200" r="172" fill="none" stroke="#C9A227" stroke-width="1.5"/>
+        <circle cx="200" cy="200" r="118" fill="none" stroke="#C9A227" stroke-width="1.5"/>
+        <text font-family="'Poppins', sans-serif" font-size="30" letter-spacing="7" fill="#F3E6CE" font-weight="700"><textPath href="#lt1" startOffset="50%" text-anchor="middle">BORCELLE</textPath></text>
+        <text font-family="'Poppins', sans-serif" font-size="20" letter-spacing="6" fill="#F3E6CE" font-weight="600"><textPath href="#lb1" startOffset="50%" text-anchor="middle">COFFEE SHOP</textPath></text>
+        <circle cx="112" cy="200" r="2.5" fill="#C9A227"/><circle cx="288" cy="200" r="2.5" fill="#C9A227"/>
+        <text x="200" y="171" font-family="'Space Mono', monospace" font-size="13" letter-spacing="3" fill="#C9A227" text-anchor="middle">ESTD ✦ 2002</text>
+        <g transform="translate(200,230)" stroke="#F3E6CE" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M -38,-6 h 66 v 26 a 33,33 0 0 1 -33,33 h 0 a 33,33 0 0 1 -33,-33 z"/>
+          <path d="M 28,2 h 14 a 14,14 0 0 1 0,28 h -10"/>
+          <path d="M -46,26 h 96" stroke-width="5"/>
+          <path d="M -10,-24 c -6,-8 4,-12 -2,-22" stroke-width="3"/><path d="M 8,-24 c -6,-8 4,-12 -2,-22" stroke-width="3"/>
+        </g>
+      </svg>
+      <span class="nav-brand-text">Borcelle</span>
+    </a>
+    <div class="nav-links">
+      <a href="index.html">Beranda</a>
+      <a href="menu.html">Menu</a>
+      <a href="tentang.html">Tentang Kami</a>
+      <a href="lokasi.html" class="active">Lokasi</a>
+    </div>
+    <a href="menu.html" class="btn btn-primary">Pesan Sekarang</a>
+  </div>
+</nav>
+
+<section class="page-hero">
+  <div class="container">
+    <span class="eyebrow">Lokasi Outlet</span>
+    <h1>Temukan Borcelle terdekat dari kamu.</h1>
+    <p>Sudah hadir di 12 titik strategis di Yogyakarta — mampir dan nikmati kehangatan secangkir kopi.</p>
+  </div>
+</section>
+
+<section style="padding-top:10px;">
+  <div class="container">
+    <div class="map-embed">
+      <iframe src="https://maps.google.com/maps?q=Yogyakarta,Indonesia&z=13&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+
+    <div class="outlet-grid">
+      <div class="card outlet-card">
+        <img src="https://images.unsplash.com/photo-1742399505376-8b0202c23971?auto=format&fit=crop&w=700&q=80" alt="Borcelle Malioboro">
+        <div class="outlet-card-body">
+          <h3>Borcelle Malioboro</h3>
+          <p class="addr">Jl. Malioboro No. 20, Yogyakarta</p>
+          <div class="outlet-meta"><span>🕐 07.00–22.00</span><span>🚗 Parkir Tersedia</span></div>
+          <a href="https://maps.google.com/maps?q=Malioboro,Yogyakarta&output=embed" class="btn btn-outline">Lihat di Peta</a>
+        </div>
+      </div>
+      <div class="card outlet-card">
+        <img src="https://images.unsplash.com/photo-1752756992329-961db6366376?auto=format&fit=crop&w=700&q=80" alt="Borcelle Tugu">
+        <div class="outlet-card-body">
+          <h3>Borcelle Tugu</h3>
+          <p class="addr">Jl. Margo Utomo No. 8, Yogyakarta</p>
+          <div class="outlet-meta"><span>🕐 06.30–21.30</span><span>📶 Wi-Fi Kencang</span></div>
+          <a href="https://maps.google.com/maps?q=Tugu,Yogyakarta&output=embed" class="btn btn-outline">Lihat di Peta</a>
+        </div>
+      </div>
+      <div class="card outlet-card">
+        <img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&w=700&q=80" alt="Borcelle UGM">
+        <div class="outlet-card-body">
+          <h3>Borcelle Kaliurang</h3>
+          <p class="addr">Jl. Kaliurang KM 5, Sleman</p>
+          <div class="outlet-meta"><span>🕐 07.00–23.00</span><span>💻 Ramah Kerja</span></div>
+          <a href="https://maps.google.com/maps?q=Kaliurang,Sleman&output=embed" class="btn btn-outline">Lihat di Peta</a>
+        </div>
+      </div>
+      <div class="card outlet-card">
+        <img src="https://images.unsplash.com/photo-1755716694115-fbb87076487e?auto=format&fit=crop&w=700&q=80" alt="Borcelle Jakal">
+        <div class="outlet-card-body">
+          <h3>Borcelle Jakal</h3>
+          <p class="addr">Jl. Kaliurang KM 10, Sleman</p>
+          <div class="outlet-meta"><span>🕐 07.00–22.00</span><span>🐾 Ramah Hewan</span></div>
+          <a href="https://maps.google.com/maps?q=Jakal,Sleman&output=embed" class="btn btn-outline">Lihat di Peta</a>
+        </div>
+      </div>
+      <div class="card outlet-card">
+        <img src="https://images.unsplash.com/photo-1676362536932-53df8ad0015a?auto=format&fit=crop&w=700&q=80" alt="Borcelle Kotabaru">
+        <div class="outlet-card-body">
+          <h3>Borcelle Kotabaru</h3>
+          <p class="addr">Jl. Suroto No. 3, Kotabaru, Yogyakarta</p>
+          <div class="outlet-meta"><span>🕐 07.00–21.00</span><span>🌿 Area Outdoor</span></div>
+          <a href="https://maps.google.com/maps?q=Kotabaru,Yogyakarta&output=embed" class="btn btn-outline">Lihat di Peta</a>
+        </div>
+      </div>
+      <div class="card outlet-card">
+        <img src="https://images.unsplash.com/photo-1642227218426-3786b108ed00?auto=format&fit=crop&w=700&q=80" alt="Borcelle Bantul">
+        <div class="outlet-card-body">
+          <h3>Borcelle Bantul</h3>
+          <p class="addr">Jl. Parangtritis KM 4, Bantul</p>
+          <div class="outlet-meta"><span>🕐 07.00–22.00</span><span>🚗 Parkir Luas</span></div>
+          <a href="https://maps.google.com/maps?q=Parangtritis,Bantul&output=embed" class="btn btn-outline">Lihat di Peta</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="200" cy="200" r="188" fill="#4A1215"/>
+            <circle cx="200" cy="200" r="188" fill="none" stroke="#F3E6CE" stroke-width="4"/>
+            <g transform="translate(200,200)" stroke="#F3E6CE" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M -38,-6 h 66 v 26 a 33,33 0 0 1 -33,33 h 0 a 33,33 0 0 1 -33,-33 z"/>
+              <path d="M 28,2 h 14 a 14,14 0 0 1 0,28 h -10"/>
+              <path d="M -46,26 h 96" stroke-width="7"/>
+            </g>
+          </svg>
+          <span style="font-family:'Poppins',sans-serif; font-weight:700; font-size:18px;">Borcelle Coffee Shop</span>
+        </div>
+        <p>Racikan kopi Nusantara dengan cerita hangat, sejak 2002.</p>
+      </div>
+      <div>
+        <h4>Jelajah</h4>
+        <a href="index.html">Beranda</a>
+        <a href="menu.html">Menu</a>
+        <a href="tentang.html">Tentang Kami</a>
+        <a href="lokasi.html">Lokasi</a>
+      </div>
+      <div>
+        <h4>Kontak</h4>
+        <p>halo@borcellecoffee.id</p>
+        <p>+62 812 3456 7890</p>
+      </div>
+      <div>
+        <h4>Ikuti Kami</h4>
+        <a href="#">Instagram</a>
+        <a href="#">TikTok</a>
+        <a href="#">WhatsApp</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Borcelle Coffee Shop. Semua hak dilindungi.</span>
+      <span>Dibuat dengan ♥ di Yogyakarta</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

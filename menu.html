@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Menu &mdash; Kedai Kopi Senja</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <div class="brand">
+        <span class="brand-mark">☕</span>
+        <span class="brand-name">Kedai Kopi Senja</span>
+      </div>
+      <nav class="nav">
+        <a href="index.html">Beranda</a>
+        <a href="menu.html" class="active-link">Menu Lengkap</a>
+        <a href="index.html#tentang">Tentang Kami</a>
+      </nav>
+      <a href="#tambah" class="btn btn-order">Tambah Menu</a>
+    </div>
+  </header>
+
+  <section class="menu-hero">
+    <div class="wrap">
+      <p class="eyebrow">Diperbarui langsung dari kasir</p>
+      <h1>Menu</h1>
+    </div>
+  </section>
+
+  <main class="wrap">
+
+    <section id="menu" class="menu-section">
+      <div class="menu-top-row">
+        <p class="result-count" id="resultCount">Menampilkan semua menu</p>
+        <div class="tabs" id="tabs">
+          <button class="tab active" data-cat="Semua">Semua</button>
+          <button class="tab" data-cat="Kopi">Kopi</button>
+          <button class="tab" data-cat="Non-Kopi">Non-Kopi</button>
+          <button class="tab" data-cat="Camilan">Camilan</button>
+        </div>
+      </div>
+
+      <div class="menu-grid" id="menuGrid"></div>
+      <p class="empty-state" id="emptyState" hidden>Belum ada menu di kategori ini. Yuk tambahkan lewat form di bawah.</p>
+    </section>
+
+    <section id="tambah" class="add-section">
+      <div class="section-head">
+        <h2>Tambah Menu Baru</h2>
+        <p>Isi form berikut untuk menambahkan menu ke daftar.</p>
+      </div>
+
+      <form id="menuForm" class="ticket-form">
+        <div class="field">
+          <label for="nama">Nama Menu</label>
+          <input type="text" id="nama" placeholder="Contoh: Es Kopi Gula Aren" required />
+        </div>
+
+        <div class="field-row">
+          <div class="field">
+            <label for="harga">Harga (Rp)</label>
+            <input type="number" id="harga" placeholder="20000" min="0" required />
+          </div>
+          <div class="field">
+            <label for="kategori">Kategori</label>
+            <select id="kategori" required>
+              <option value="Kopi">Kopi</option>
+              <option value="Non-Kopi">Non-Kopi</option>
+              <option value="Camilan">Camilan</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="gambar">Link Foto (opsional)</label>
+          <input type="url" id="gambar" placeholder="https://... (kosongkan untuk pakai foto default)" />
+        </div>
+
+        <div class="field">
+          <label for="deskripsi">Deskripsi Singkat</label>
+          <textarea id="deskripsi" rows="2" placeholder="Bahan atau ciri khas menu ini"></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Tambahkan ke Menu</button>
+      </form>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <p>&copy; <span id="year"></span> Kedai Kopi Senja. Dibuat dengan secangkir kesabaran.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

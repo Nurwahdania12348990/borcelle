@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tentang Kami — Borcelle Coffee Shop</title>
+<link rel="stylesheet" href="style.css">
+<style>
+.about-hero{ position:relative; height:420px; border-radius:0; overflow:hidden; margin-top:0; }
+.about-hero img{ width:100%; height:100%; object-fit:cover; }
+.about-hero::after{ content:""; position:absolute; inset:0; background:linear-gradient(180deg, rgba(43,23,16,0.15), rgba(43,23,16,0.75)); }
+.about-hero-content{ position:absolute; inset:0; display:flex; flex-direction:column; justify-content:flex-end; padding:50px 24px; max-width:1180px; margin:0 auto; color:var(--cream); }
+.about-hero-content h1{ font-size:42px; color:var(--white); }
+@media (max-width:768px){ .about-hero-content h1{ font-size:30px; } }
+
+.story-wrap{ display:grid; grid-template-columns:1fr 1fr; gap:56px; align-items:center; }
+@media (max-width:900px){ .story-wrap{ grid-template-columns:1fr; } }
+.story-wrap img{ border-radius:24px; box-shadow:var(--shadow); height:440px; object-fit:cover; width:100%; }
+
+.values-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:26px; }
+@media (max-width:860px){ .values-grid{ grid-template-columns:1fr; } }
+.value-card{ padding:30px; }
+.value-card .num{ font-family:'Space Mono',monospace; color:var(--gold); font-size:13px; letter-spacing:2px; }
+.value-card h3{ font-size:19px; margin:10px 0 8px; }
+.value-card p{ font-size:14px; color:var(--espresso-soft); margin:0; }
+
+.timeline{ position:relative; padding-left:30px; border-left:2px solid var(--line); }
+.timeline-item{ position:relative; padding-bottom:36px; }
+.timeline-item:last-child{ padding-bottom:0; }
+.timeline-item::before{
+  content:""; position:absolute; left:-37px; top:4px; width:12px; height:12px; border-radius:50%; background:var(--oxblood);
+  box-shadow:0 0 0 4px var(--cream);
+}
+.timeline-item .yr{ font-family:'Space Mono',monospace; color:var(--oxblood); font-size:13px; letter-spacing:2px; }
+.timeline-item h4{ font-size:17px; margin:6px 0 6px; }
+.timeline-item p{ margin:0; font-size:14px; color:var(--espresso-soft); max-width:460px; }
+</style>
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-brand">
+      <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+        <defs><path id="tt1" d="M 70,210 A 130,130 0 0 1 330,210" /><path id="tb1" d="M 90,255 A 110,110 0 0 0 310,255" />
+        <radialGradient id="tg1" cx="50%" cy="42%" r="65%"><stop offset="0%" stop-color="#9A2E33"/><stop offset="100%" stop-color="#4A1215"/></radialGradient></defs>
+        <circle cx="200" cy="200" r="188" fill="url(#tg1)"/>
+        <circle cx="200" cy="200" r="188" fill="none" stroke="#F3E6CE" stroke-width="4"/>
+        <circle cx="200" cy="200" r="172" fill="none" stroke="#C9A227" stroke-width="1.5"/>
+        <circle cx="200" cy="200" r="118" fill="none" stroke="#C9A227" stroke-width="1.5"/>
+        <text font-family="'Poppins', sans-serif" font-size="30" letter-spacing="7" fill="#F3E6CE" font-weight="700"><textPath href="#tt1" startOffset="50%" text-anchor="middle">BORCELLE</textPath></text>
+        <text font-family="'Poppins', sans-serif" font-size="20" letter-spacing="6" fill="#F3E6CE" font-weight="600"><textPath href="#tb1" startOffset="50%" text-anchor="middle">COFFEE SHOP</textPath></text>
+        <circle cx="112" cy="200" r="2.5" fill="#C9A227"/><circle cx="288" cy="200" r="2.5" fill="#C9A227"/>
+        <text x="200" y="171" font-family="'Space Mono', monospace" font-size="13" letter-spacing="3" fill="#C9A227" text-anchor="middle">ESTD ✦ 2002</text>
+        <g transform="translate(200,230)" stroke="#F3E6CE" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M -38,-6 h 66 v 26 a 33,33 0 0 1 -33,33 h 0 a 33,33 0 0 1 -33,-33 z"/>
+          <path d="M 28,2 h 14 a 14,14 0 0 1 0,28 h -10"/>
+          <path d="M -46,26 h 96" stroke-width="5"/>
+          <path d="M -10,-24 c -6,-8 4,-12 -2,-22" stroke-width="3"/><path d="M 8,-24 c -6,-8 4,-12 -2,-22" stroke-width="3"/>
+        </g>
+      </svg>
+      <span class="nav-brand-text">Borcelle</span>
+    </a>
+    <div class="nav-links">
+      <a href="index.html">Beranda</a>
+      <a href="menu.html">Menu</a>
+      <a href="tentang.html" class="active">Tentang Kami</a>
+      <a href="lokasi.html">Lokasi</a>
+    </div>
+    <a href="menu.html" class="btn btn-primary">Pesan Sekarang</a>
+  </div>
+</nav>
+
+<div class="about-hero">
+  <img src="https://images.unsplash.com/photo-1742399505376-8b0202c23971?auto=format&fit=crop&w=1600&q=80" alt="Fasad Borcelle Coffee Shop">
+  <div class="about-hero-content">
+    <span class="eyebrow" style="color:var(--gold);">Tentang Kami</span>
+    <h1>Dari satu gerobak kecil,<br>jadi rumah kedua pecinta kopi.</h1>
+  </div>
+</div>
+
+<section>
+  <div class="container story-wrap">
+    <img src="https://images.unsplash.com/photo-1752756992329-961db6366376?auto=format&fit=crop&w=900&q=80" alt="Interior Borcelle Coffee Shop">
+    <div>
+      <span class="eyebrow">Cerita Kami</span>
+      <h2 style="font-size:30px; font-weight:700; margin-bottom:16px;">Dimulai dari secangkir kopi tubruk di teras rumah.</h2>
+      <p style="color:var(--espresso-soft); margin-bottom:14px;">Tahun 2002, Borcelle mulai sebagai warung kopi kecil di sudut Yogyakarta. Berbekal resep kopi tubruk turun-temurun dan biji kopi dari petani lokal, kami percaya secangkir kopi yang baik bisa menyatukan orang — teman lama, rekan kerja, atau orang asing yang duduk semeja.</p>
+      <p style="color:var(--espresso-soft);">Kini Borcelle tumbuh menjadi coffee shop dengan racikan yang lebih beragam, namun nilai yang sama tetap kami jaga: kualitas biji kopi, keramahan barista, dan kehangatan tempat singgah.</p>
+    </div>
+  </div>
+</section>
+
+<section style="background:var(--cream-2);">
+  <div class="container">
+    <div class="section-head" style="margin:0 auto 44px; text-align:center;">
+      <span class="eyebrow">Perjalanan Kami</span>
+      <h2>Dua dekade meracik kehangatan.</h2>
+    </div>
+    <div style="max-width:640px; margin:0 auto;">
+      <div class="timeline">
+        <div class="timeline-item">
+          <span class="yr">2002</span>
+          <h4>Warung kopi pertama dibuka</h4>
+          <p>Berawal dari teras rumah di Yogyakarta dengan menu kopi tubruk sederhana.</p>
+        </div>
+        <div class="timeline-item">
+          <span class="yr">2011</span>
+          <h4>Outlet pertama resmi berdiri</h4>
+          <p>Borcelle pindah ke ruko pertama dan mulai menambah menu kopi susu.</p>
+        </div>
+        <div class="timeline-item">
+          <span class="yr">2018</span>
+          <h4>Ekspansi ke 6 outlet</h4>
+          <p>Menambah menu non-kopi dan cemilan, memperluas jangkauan pelanggan.</p>
+        </div>
+        <div class="timeline-item">
+          <span class="yr">2026</span>
+          <h4>12 outlet di Yogyakarta</h4>
+          <p>Terus tumbuh sambil menjaga rasa dan kehangatan yang sama seperti dulu.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="section-head" style="text-align:center; margin:0 auto 44px;">
+      <span class="eyebrow">Nilai Kami</span>
+      <h2>Yang kami pegang di setiap cangkir.</h2>
+    </div>
+    <div class="values-grid">
+      <div class="card value-card">
+        <span class="num">01</span>
+        <h3>Kualitas Dulu</h3>
+        <p>Kami tidak berkompromi soal biji kopi, kebersihan, dan konsistensi rasa.</p>
+      </div>
+      <div class="card value-card">
+        <span class="num">02</span>
+        <h3>Keramahan Nyata</h3>
+        <p>Setiap barista dilatih untuk mengenal pelanggan, bukan sekadar melayani.</p>
+      </div>
+      <div class="card value-card">
+        <span class="num">03</span>
+        <h3>Mendukung Petani Lokal</h3>
+        <p>Kami membeli langsung dari petani kopi Nusantara dengan harga yang adil.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="200" cy="200" r="188" fill="#4A1215"/>
+            <circle cx="200" cy="200" r="188" fill="none" stroke="#F3E6CE" stroke-width="4"/>
+            <g transform="translate(200,200)" stroke="#F3E6CE" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M -38,-6 h 66 v 26 a 33,33 0 0 1 -33,33 h 0 a 33,33 0 0 1 -33,-33 z"/>
+              <path d="M 28,2 h 14 a 14,14 0 0 1 0,28 h -10"/>
+              <path d="M -46,26 h 96" stroke-width="7"/>
+            </g>
+          </svg>
+          <span style="font-family:'Poppins',sans-serif; font-weight:700; font-size:18px;">Borcelle Coffee Shop</span>
+        </div>
+        <p>Racikan kopi Nusantara dengan cerita hangat, sejak 2002.</p>
+      </div>
+      <div>
+        <h4>Jelajah</h4>
+        <a href="index.html">Beranda</a>
+        <a href="menu.html">Menu</a>
+        <a href="tentang.html">Tentang Kami</a>
+        <a href="lokasi.html">Lokasi</a>
+      </div>
+      <div>
+        <h4>Kontak</h4>
+        <p>halo@borcellecoffee.id</p>
+        <p>+62 812 3456 7890</p>
+      </div>
+      <div>
+        <h4>Ikuti Kami</h4>
+        <a href="#">Instagram</a>
+        <a href="#">TikTok</a>
+        <a href="#">WhatsApp</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Borcelle Coffee Shop. Semua hak dilindungi.</span>
+      <span>Dibuat dengan ♥ di Yogyakarta</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
